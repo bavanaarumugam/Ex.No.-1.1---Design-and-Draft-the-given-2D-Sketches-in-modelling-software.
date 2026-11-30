@@ -43,6 +43,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## OUTPUT
 
+<img width="1217" height="860" alt="image" src="https://github.com/user-attachments/assets/571462a6-d8e5-4e98-9431-8d2228fdb06d" />
 
 ## RESULT
 Thus the given sketch is drawn and drafted using fusion 360 tool.
